@@ -3,3 +3,4 @@ name: demo11
 runtime: node20
 version: 1.0.0
 entrypoint: index.js
+start: npm start
